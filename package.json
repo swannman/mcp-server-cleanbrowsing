@@ -1,0 +1,25 @@
+{
+  "name": "mcp-server-cleanbrowsing",
+  "version": "1.0.0",
+  "description": "MCP server for the CleanBrowsing DNS filtering API",
+  "type": "module",
+  "main": "build/index.js",
+  "bin": {
+    "mcp-server-cleanbrowsing": "build/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsx watch src/index.ts",
+    "start": "node build/index.js"
+  },
+  "keywords": ["mcp", "cleanbrowsing", "dns", "filtering"],
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.24.3"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.9.3"
+  }
+}
